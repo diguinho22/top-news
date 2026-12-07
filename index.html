@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOPNEWS | Notícias</title>
+<link rel="stylesheet" href="trabalho02.css">
+</head>
+
+<body>
+
+<header>
+<div class="topo">
+<h1>TOP<span>NEWS</span></h1>
+<p>INFORMAÇÃO QUE CONECTA VOCÊ AO MUNDO</p>
+</div>
+</header>
+
+<nav>
+<button onclick="mostrarTodas()">Início</button>
+<button onclick="mostrarTecnologia()">Tecnologia</button>
+<button onclick="mostrarEsportes()">Esportes</button>
+<button onclick="mostrarBrasil()">Brasil</button>
+</nav>
+
+<main>
+
+<section class="boas-vindas">
+<p class="destaque">FIQUE POR DENTRO</p>
+<h2>As notícias mais importantes em um só lugar.</h2>
+<p>Informação, conhecimento e novidades para você.</p>
+</section>
+
+<section id="busca">
+<h2>Encontre sua notícia</h2>
+
+<input type="text" id="pesquisa"
+placeholder="Digite o título ou assunto...">
+
+<button onclick="pesquisar()">Pesquisar</button>
+</section>
+
+<p id="mensagem">Bem-vindo ao TOPNEWS!</p>
+
+<section class="titulo-secao">
+<p>FIQUE INFORMADO</p>
+<h2>Últimas notícias</h2>
+</section>
+
+<section id="noticias">
+
+<div class="card" id="tecnologia">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmI7K2auU2Nm2RqF9lYz21lGHGav2JBOYUTVv99AgSdg&s=10"
+alt="Placa eletrônica">
+
+<div class="conteudo">
+<p class="categoria">TECNOLOGIA</p>
+<h3>A inteligência artificial está transformando o mundo</h3>
+<p>Descubra como a tecnologia está mudando a maneira como estudamos e trabalhamos.</p>
+<a href="#artigo-tecnologia" onclick="mostrarTecnologia()">LER NOTÍCIA →</a>
+</div>
+
+</div>
+
+<div class="card" id="esportes">
+
+<img src="https://blog.lojaodosesportes.com.br/wp-content/uploads/2024/10/20241014104121.jpeg"
+alt="Bola de futebol">
+
+<div class="conteudo">
+<p class="categoria">ESPORTES</p>
+<h3>A importância do esporte na vida das pessoas</h3>
+<p>Conheça os benefícios das atividades físicas para o corpo e a mente.</p>
+<a href="#artigo-esportes" onclick="mostrarEsportes()">LER NOTÍCIA →</a>
+</div>
+
+</div>
+
+<div class="card" id="brasil">
+
+<img src="https://thumbs.dreamstime.com/b/%C3%A1rvores-verdes-de-floresta-tropical-vista-do-pico-da-superf%C3%ADcie-a%C3%A9rea-das-florestas-selvagens-para-o-fundo-ecossistema-%C3%A1rvore-239769627.jpg"
+alt="Floresta brasileira">
+
+<div class="conteudo">
+<p class="categoria">BRASIL</p>
+<h3>Preservar a natureza é cuidar do nosso futuro</h3>
+<p>Pequenas atitudes podem ajudar a proteger o meio ambiente.</p>
+<a href="#artigo-brasil" onclick="mostrarBrasil()">LER NOTÍCIA →</a>
+</div>
+
+</div>
+
+</section>
+
+<section class="artigos">
+
+<div class="titulo-secao">
+<p>LEIA MAIS</p>
+<h2>Notícias completas</h2>
+</div>
+
+<article id="artigo-tecnologia" class="artigo">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmI7K2auU2Nm2RqF9lYz21lGHGav2JBOYUTVv99AgSdg&s=10"
+alt="Componentes de tecnologia">
+
+<div>
+<p class="categoria">TECNOLOGIA</p>
+<h2>A inteligência artificial está transformando o mundo</h2>
+<p>A inteligência artificial está cada vez mais presente na vida das pessoas. Ela ajuda nos estudos, organiza tarefas e facilita o trabalho em diversas áreas.</p>
+</div>
+</article>
+
+<article id="artigo-esportes" class="artigo">
+<img src="https://blog.lojaodosesportes.com.br/wp-content/uploads/2024/10/20241014104121.jpeg"
+alt="Bola de futebol">
+
+<div>
+<p class="categoria">ESPORTES</p>
+<h2>A importância do esporte na vida das pessoas</h2>
+<p>Praticar esportes é uma ótima maneira de cuidar da saúde. As atividades físicas ajudam o corpo e incentivam o trabalho em equipe.</p>
+</div>
+</article>
+
+<article id="artigo-brasil" class="artigo">
+<img src="https://thumbs.dreamstime.com/b/%C3%A1rvores-verdes-de-floresta-tropical-vista-do-pico-da-superf%C3%ADcie-a%C3%A9rea-das-florestas-selvagens-para-o-fundo-ecossistema-%C3%A1rvore-239769627.jpg"
+alt="Floresta">
+
+<div>
+<p class="categoria">BRASIL</p>
+<h2>Preservar a natureza é cuidar do nosso futuro</h2>
+<p>A preservação do meio ambiente é muito importante. Cuidar das florestas, dos rios e dos animais ajuda a proteger o nosso futuro.</p>
+</div>
+</article>
+
+</section>
+
+<!-- FORMULÁRIO DE CADASTRO -->
+
+<section class="cadastro">
+
+<div class="titulo-secao">
+<p>PARTICIPE DO TOPNEWS</p>
+<h2>Cadastre uma nova notícia</h2>
+<p>Compartilhe informações com nossos leitores.</p>
+</div>
+
+<div class="formulario">
+
+<label>Título da notícia</label>
+<input type="text" id="tituloNova"
+placeholder="Digite o título da notícia">
+
+<label>Categoria</label>
+<select id="categoriaNova">
+<option value="">Escolha uma categoria</option>
+<option value="TECNOLOGIA">Tecnologia</option>
+<option value="ESPORTES">Esportes</option>
+<option value="BRASIL">Brasil</option>
+</select>
+
+<label>Descrição da notícia</label>
+<textarea id="descricaoNova"
+placeholder="Escreva um resumo da notícia"></textarea>
+
+<label>Link da imagem</label>
+<input type="text" id="imagemNova"
+placeholder="Cole o link da imagem">
+
+<input type="text" id="tituloNoticia"
+placeholder="Digite o título" required>
+
+<button type="button" onclick="cadastrarNoticia()">
+PUBLICAR NOTÍCIA
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+<h2>TOP<span>NEWS</span></h2>
+<p>Informação que conecta você ao mundo.</p>
+<p>© 2026 TOPNEWS - Todos os direitos reservados.</p>
+</footer>
+
+<script src="trabalho02.js"></script>
+
+</body>
+</html>
+
