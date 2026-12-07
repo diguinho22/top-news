@@ -1,0 +1,349 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f1f4f8;
+color: #222;
+}
+
+/* CABEÇALHO */
+
+header {
+background-color: #101d35;
+color: white;
+padding: 30px;
+text-align: center;
+}
+
+.topo h1 {
+font-size: 40px;
+letter-spacing: 3px;
+}
+
+.topo span, footer span {
+color: #00aaff;
+}
+
+.topo p {
+margin-top: 10px;
+font-size: 12px;
+letter-spacing: 2px;
+}
+
+/* MENU */
+
+nav {
+background-color: #18345c;
+padding: 15px;
+text-align: center;
+}
+
+nav button {
+background: transparent;
+color: white;
+border: none;
+padding: 12px 20px;
+margin: 5px;
+cursor: pointer;
+font-size: 15px;
+}
+
+nav button:hover {
+background-color: #008bd2;
+border-radius: 5px;
+}
+
+/* CONTEÚDO */
+
+main {
+width: 90%;
+max-width: 1200px;
+margin: auto;
+}
+
+/* DESTAQUE */
+
+.boas-vindas {
+background-color: #18345c;
+color: white;
+text-align: center;
+padding: 65px 20px;
+margin-top: 30px;
+border-radius: 12px;
+}
+
+.boas-vindas h2 {
+font-size: 30px;
+margin: 15px;
+}
+
+.boas-vindas p {
+margin: 10px;
+}
+
+.destaque {
+color: #00c2ff;
+font-weight: bold;
+letter-spacing: 3px;
+}
+
+/* PESQUISA */
+
+#busca {
+text-align: center;
+padding: 40px 10px;
+}
+
+#busca h2 {
+margin-bottom: 20px;
+}
+
+#busca input {
+width: 60%;
+max-width: 450px;
+padding: 14px;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 15px;
+}
+
+#busca button {
+padding: 14px 22px;
+background-color: #008bd2;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+}
+
+/* MENSAGEM */
+
+#mensagem {
+text-align: center;
+color: #008bd2;
+font-weight: bold;
+margin: 20px;
+}
+
+/* TÍTULOS */
+
+.titulo-secao {
+margin: 35px 0 25px;
+}
+
+.titulo-secao > p:first-child {
+color: #008bd2;
+font-weight: bold;
+letter-spacing: 2px;
+margin-bottom: 8px;
+}
+
+.titulo-secao h2 {
+font-size: 28px;
+}
+
+/* CARTÕES */
+
+#noticias {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.card {
+background-color: white;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 3px 15px rgba(0,0,0,0.10);
+transition: 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+.card img {
+width: 100%;
+height: 210px;
+object-fit: cover;
+}
+
+.conteudo {
+padding: 22px;
+}
+
+.categoria {
+color: #008bd2;
+font-weight: bold;
+font-size: 12px;
+margin-bottom: 12px;
+}
+
+.conteudo h3 {
+font-size: 19px;
+margin-bottom: 12px;
+line-height: 1.4;
+}
+
+.conteudo p {
+color: #666;
+line-height: 1.6;
+margin-bottom: 18px;
+}
+
+.conteudo a {
+display: inline-block;
+color: #008bd2;
+text-decoration: none;
+font-weight: bold;
+}
+
+/* NOTÍCIAS COMPLETAS */
+
+.artigos {
+margin-top: 60px;
+margin-bottom: 60px;
+}
+
+.artigos article {
+background-color: white;
+display: flex;
+gap: 25px;
+align-items: center;
+padding: 20px;
+margin-bottom: 25px;
+border-radius: 12px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.artigos article img {
+width: 35%;
+height: 220px;
+object-fit: cover;
+border-radius: 8px;
+}
+
+.artigos article h2 {
+margin-bottom: 15px;
+color: #18345c;
+}
+
+.artigos article p {
+line-height: 1.8;
+color: #555;
+}
+
+/* FORMULÁRIO */
+
+.cadastro {
+margin: 60px 0;
+}
+
+.formulario {
+background-color: white;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 3px 15px rgba(0,0,0,0.10);
+max-width: 750px;
+margin: auto;
+}
+
+.formulario label {
+display: block;
+margin: 18px 0 8px;
+font-weight: bold;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+width: 100%;
+padding: 14px;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 15px;
+font-family: Arial;
+}
+
+.formulario textarea {
+height: 130px;
+resize: vertical;
+}
+
+.formulario button {
+width: 100%;
+padding: 15px;
+margin-top: 25px;
+background-color: #008bd2;
+color: white;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.formulario button:hover {
+background-color: #005f99;
+}
+
+/* RODAPÉ */
+
+footer {
+background-color: #101d35;
+color: white;
+text-align: center;
+padding: 35px;
+}
+
+footer h2 {
+margin-bottom: 10px;
+}
+
+footer p {
+margin: 10px;
+}
+
+/* CELULAR */
+
+@media (max-width: 800px) {
+
+#noticias {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.artigos article {
+display: block;
+}
+
+.artigos article img {
+width: 100%;
+margin-bottom: 15px;
+}
+
+}
+
+@media (max-width: 550px) {
+
+#noticias {
+grid-template-columns: 1fr;
+}
+
+#busca input {
+width: 100%;
+margin-bottom: 10px;
+}
+
+.boas-vindas h2 {
+font-size: 23px;
+}
+
+nav button {
+padding: 10px;
+}
+
+}
